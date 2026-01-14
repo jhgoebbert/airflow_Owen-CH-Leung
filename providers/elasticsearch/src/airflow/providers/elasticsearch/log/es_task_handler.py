@@ -39,6 +39,7 @@ import elasticsearch
 import pendulum
 from elasticsearch import helpers
 from elasticsearch.exceptions import NotFoundError
+from sqlalchemy import select
 
 import airflow.logging_config as alc
 from airflow.models.dagrun import DagRun
